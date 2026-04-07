@@ -1,0 +1,38 @@
+[
+  {
+    "id": "demo0001",
+    "name": "Alice Smith",
+    "email": "alice@example.com",
+    "status": "prospect",
+    "notes": "Met at SaaS conference. Interested in enterprise plan.",
+    "created_at": "2026-03-01T10:00:00",
+    "updated_at": "2026-03-15T14:30:00"
+  },
+  {
+    "id": "demo0002",
+    "name": "Bob Johnson",
+    "email": "bob@acme.com",
+    "status": "lead",
+    "notes": "Inbound inquiry via website contact form.",
+    "created_at": "2026-03-20T09:00:00",
+    "updated_at": "2026-03-20T09:00:00"
+  },
+  {
+    "id": "demo0003",
+    "name": "Carol White",
+    "email": "carol@bigco.com",
+    "status": "customer",
+    "notes": "Signed annual contract Q1. Happy with onboarding.",
+    "created_at": "2026-01-10T11:00:00",
+    "updated_at": "2026-02-01T16:00:00"
+  },
+  {
+    "id": "0770920c",
+    "name": "Sarah Connor",
+    "email": "sarah@bigcorp.com",
+    "status": "lead",
+    "notes": "",
+    "created_at": "2026-04-04T23:18:20.901820",
+    "updated_at": "2026-04-04T23:19:09.648393"
+  }
+]
